@@ -1,0 +1,89 @@
+* {
+  box-sizing: border-box;
+}
+body {
+  font-family: system-ui, sans-serif;
+  margin: 0;
+  padding: 1.5rem;
+  background: #fafafa;
+  color: #1a1a1a;
+}
+.app {
+  max-width: 960px;
+  margin: 0 auto;
+}
+h1 {
+  font-size: 1.4rem;
+}
+.search {
+  margin-bottom: 1.5rem;
+  padding-bottom: 1rem;
+  border-bottom: 1px solid #ddd;
+}
+.search input {
+  padding: 0.4rem;
+  margin-right: 0.5rem;
+}
+.search-message {
+  font-style: italic;
+  color: #555;
+}
+.toolbar {
+  margin-bottom: 0.5rem;
+}
+table.songs-table {
+  border-collapse: collapse;
+  width: 100%;
+  font-size: 0.85rem;
+  margin-bottom: 0.75rem;
+  overflow-x: auto;
+  display: block;
+}
+.songs-table th,
+.songs-table td {
+  border: 1px solid #ddd;
+  padding: 0.35rem 0.5rem;
+  text-align: left;
+  white-space: nowrap;
+}
+.songs-table th.sortable {
+  cursor: pointer;
+  user-select: none;
+}
+.songs-table td.flagged {
+  background: #fff3cd;
+}
+.flag-dot {
+  display: inline-block;
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: #d9822b;
+  margin-right: 4px;
+}
+.stars {
+  cursor: pointer;
+}
+.star {
+  color: #ccc;
+  font-size: 1rem;
+}
+.star.filled {
+  color: #f5a623;
+}
+.star.error {
+  color: #d9534f;
+}
+.pagination {
+  display: flex;
+  gap: 0.75rem;
+  align-items: center;
+  margin-bottom: 1.5rem;
+}
+.error {
+  color: #d9534f;
+}
+.empty {
+  color: #777;
+  font-style: italic;
+}

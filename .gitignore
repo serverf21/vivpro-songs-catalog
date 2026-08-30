@@ -1,0 +1,32 @@
+# Working-doc files excluded from the graded set
+notes.md
+PRD.md
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+.venv/
+venv/
+*.egg-info/
+.mypy_cache/
+.ruff_cache/
+
+# Node / frontend
+node_modules/
+frontend/dist/
+.vite/
+npm-debug.log*
+
+# Editors / OS
+.DS_Store
+.vscode/
+.idea/
+
+# Env
+.env
+.env.local
+
+# Runtime state (not source data — regenerates empty, like a tiny db file)
+backend/ratings.json
